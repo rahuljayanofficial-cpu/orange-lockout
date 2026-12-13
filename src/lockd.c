@@ -33,11 +33,34 @@ typedef struct {
     uint64_t salt;
     uint64_t hash; /* the PIN is never stored */
     long long placed;
+    int tries;                /* wrong PINs in a row */
+    long long cooldown_until; /* refuses every unlock until then */
 } lock_t;
 
 static lock_t locks[MAX_LOCKS];
 static int nlocks;
 static int cfd = -1; /* our controller connection to the contactor driver */
+
+/* Counts since this lock service started, and the latest events, for the tablet page. */
+static int n_refused_locked, n_refused_insulation, n_granted, n_wrong_pins, n_cooldown;
+static hvl_event_t events[NEVENTS];
+static int ev_next, ev_count;
+
+static void add_event(uid_t who, const char *what, const char *result, const char *reason)
+{
+    struct timespec ts;
+    clock_gettime(CLOCK_REALTIME, &ts);
+    hvl_event_t *e = &events[ev_next];
+    e->t = (int32_t)ts.tv_sec;
+    e->ms = (int32_t)(ts.tv_nsec / 1000000L);
+    snprintf(e->who, sizeof(e->who), "%s", uid_name(who));
+    snprintf(e->what, sizeof(e->what), "%s", what);
+    snprintf(e->result, sizeof(e->result), "%s", result);
+    snprintf(e->reason, sizeof(e->reason), "%s", reason);
+    ev_next = (ev_next + 1) % NEVENTS;
+    if (ev_count < NEVENTS)
+        ev_count++;
+}
 static iofunc_attr_t a_lock;
 static resmgr_connect_funcs_t cfuncs;
 static resmgr_io_funcs_t iofuncs;
@@ -98,9 +121,9 @@ static int save_locks(void)
         return errno;
     char line[128];
     for (int i = 0; i < nlocks; i++) {
-        int n = snprintf(line, sizeof(line), "%s %016llx %016llx %lld\n", locks[i].tech,
+        int n = snprintf(line, sizeof(line), "%s %016llx %016llx %lld %d %lld\n", locks[i].tech,
                          (unsigned long long)locks[i].salt, (unsigned long long)locks[i].hash,
-                         locks[i].placed);
+                         locks[i].placed, locks[i].tries, locks[i].cooldown_until);
         if (write(fd, line, (size_t)n) != n) {
             int e = errno;
             close(fd);
@@ -126,31 +149,45 @@ static void load_locks(void)
         return;
     char tech[64];
     unsigned long long salt, hash;
-    long long placed;
+    long long placed, until;
+    int tries;
     while (nlocks < MAX_LOCKS &&
-           fscanf(f, "%63s %llx %llx %lld", tech, &salt, &hash, &placed) == 4) {
+           fscanf(f, "%63s %llx %llx %lld %d %lld", tech, &salt, &hash, &placed, &tries, &until) == 6) {
         snprintf(locks[nlocks].tech, sizeof(locks[nlocks].tech), "%s", tech);
         locks[nlocks].salt = salt;
         locks[nlocks].hash = hash;
         locks[nlocks].placed = placed;
+        locks[nlocks].tries = tries;
+        locks[nlocks].cooldown_until = until;
         nlocks++;
     }
     fclose(f);
 }
 
-/* Send one command to the contactor driver over our controller connection. */
+/* Send one command to the contactor driver over our controller connection.
+ * A connection left over from a driver that has died is replaced once. */
 static int contactor(int dcmd, hv_status_t *s)
 {
-    memset(s, 0, sizeof(*s));
-    if (cfd < 0) {
-        cfd = open(PATH_CONTACTOR, O_RDWR);
-        if (cfd < 0)
-            return errno;
-    }
-    int r = devctl(cfd, dcmd, s, sizeof(*s), NULL);
-    if (r != EOK && r != EAGAIN) {
+    int r = EOK;
+    for (int attempt = 0; attempt < 2; attempt++) {
+        memset(s, 0, sizeof(*s));
+        if (cfd < 0) {
+            cfd = open(PATH_CONTACTOR, O_RDWR);
+            if (cfd < 0)
+                return errno;
+            hv_status_t o;
+            if (nlocks > 0) /* a fresh driver: with locks on, make sure power stays off */
+                devctl(cfd, DCMD_HV_OPEN, &o, sizeof(o), NULL);
+            else
+                devctl(cfd, DCMD_HV_STATUS, &o, sizeof(o), NULL);
+            LOG(WHO, "EV=driver_connected locks=%d contactors=%s", nlocks, state_name(o.state));
+        }
+        r = devctl(cfd, dcmd, s, sizeof(*s), NULL);
+        if (r == EOK || r == EAGAIN)
+            return r;
         close(cfd);
         cfd = -1;
+        LOG(WHO, "EV=driver_lost errno=%d(%s)", r, strerror(r));
     }
     return r;
 }
@@ -264,12 +301,31 @@ static void do_unlock(const hvl_req_t *q, pid_t pid, uid_t euid, hvl_reply_t *re
             q->tech, pid, nlocks);
         return;
     }
-    if (pin_hash(locks[i].salt, q->pin) != locks[i].hash) {
-        REPLY(0, "that PIN does not open %s's lock", q->tech);
-        LOG(WHO, "EV=unlock tech=%s by_pid=%d result=REFUSED reason=pin-mismatch locks=%d",
-            q->tech, pid, nlocks);
+    lock_t *l = &locks[i];
+    long long now = (long long)time(NULL);
+    if (l->cooldown_until > now) {
+        n_cooldown++;
+        REPLY(0, "too many wrong PINs: no unlocks for %lld s", l->cooldown_until - now);
+        LOG(WHO, "EV=unlock tech=%s by_pid=%d result=REFUSED reason=too-many-wrong-pins cooldown_left=%lld locks=%d",
+            q->tech, pid, l->cooldown_until - now, nlocks);
         return;
     }
+    if (pin_hash(l->salt, q->pin) != l->hash) {
+        n_wrong_pins++;
+        if (++l->tries >= PIN_TRIES) {
+            l->tries = 0;
+            l->cooldown_until = now + PIN_COOLDOWN_S;
+        }
+        save_locks(); /* a restart must not reset the count */
+        if (l->cooldown_until > now)
+            REPLY(0, "wrong PIN: %s's lock refuses unlocks for %d s", q->tech, PIN_COOLDOWN_S);
+        else
+            REPLY(0, "that PIN does not open %s's lock (%d of %d)", q->tech, l->tries, PIN_TRIES);
+        LOG(WHO, "EV=unlock tech=%s by_pid=%d result=REFUSED reason=pin-mismatch tries=%d cooldown=%s locks=%d",
+            q->tech, pid, l->tries, l->cooldown_until > now ? "started" : "no", nlocks);
+        return;
+    }
+    l->tries = 0;
     lock_t saved = locks[i];
     locks[i] = locks[nlocks - 1];
     nlocks--;
@@ -294,7 +350,8 @@ static void do_close(const hvl_req_t *q, pid_t pid, uid_t euid, hvl_reply_t *rep
     char names[MAX_LOCKS * 16 + 8];
     lock_names(names, sizeof(names));
     if (nlocks > 0) {
-        REPLY(0, "%d lock(s) on (%s): contactors stay open", nlocks, names);
+        n_refused_locked++;
+        REPLY(0, "%d lock(s) on (%s): power stays off", nlocks, names);
         rep->state = HV_OPEN;
         LOG(WHO, "EV=close_req from=%s uid=%d pid=%d why=\"%s\" locks=%d holders=%s result=REFUSED reason=locked",
             uid_name(euid), (int)euid, pid, q->why, nlocks, names);
@@ -309,14 +366,15 @@ static void do_close(const hvl_req_t *q, pid_t pid, uid_t euid, hvl_reply_t *rep
     }
     rep->state = s.state;
     if (s.state == HV_CLOSED) {
+        n_granted++;
         REPLY(1, "contactors already closed");
         LOG(WHO, "EV=close_req from=%s uid=%d pid=%d why=\"%s\" locks=0 result=GRANTED reason=already-closed",
             uid_name(euid), (int)euid, pid, q->why);
         return;
     }
     if (s.insulation < INSULATION_MIN) {
-        REPLY(0, "insulation reading %d ohm/V is below %d: contactors stay open", s.insulation,
-              INSULATION_MIN);
+        n_refused_insulation++;
+        REPLY(0, "insulation %d ohm/V is below %d: power stays off", s.insulation, INSULATION_MIN);
         LOG(WHO, "EV=close_req from=%s uid=%d pid=%d why=\"%s\" locks=0 insulation=%d result=REFUSED reason=insulation",
             uid_name(euid), (int)euid, pid, q->why, s.insulation);
         return;
@@ -329,7 +387,8 @@ static void do_close(const hvl_req_t *q, pid_t pid, uid_t euid, hvl_reply_t *rep
         return;
     }
     rep->state = s.state;
-    REPLY(1, "no locks and insulation %d ohm/V: contactors closed", s.insulation);
+    n_granted++;
+    REPLY(1, "no locks, insulation %d ohm/V: contactors closed", s.insulation);
     LOG(WHO, "EV=close_req from=%s uid=%d pid=%d why=\"%s\" locks=0 insulation=%d result=GRANTED contactors=CLOSED",
         uid_name(euid), (int)euid, pid, q->why, s.insulation);
 }
@@ -345,6 +404,33 @@ static void do_status(hvl_reply_t *rep)
           r == EOK ? state_name(s.state) : "UNKNOWN", r == EOK ? s.insulation : -1);
 }
 
+static hvl_view_t view; /* replied from here, after the handler returns */
+
+static void do_view(void)
+{
+    hv_status_t s;
+    memset(&view, 0, sizeof(view));
+    int r = contactor(DCMD_HV_STATUS, &s);
+    view.driver_ok = r == EOK;
+    view.state = r == EOK ? s.state : HV_OPEN;
+    view.insulation = r == EOK ? s.insulation : -1;
+    view.locks = nlocks;
+    view.refused_locked = n_refused_locked;
+    view.refused_insulation = n_refused_insulation;
+    view.granted = n_granted;
+    view.wrong_pins = n_wrong_pins;
+    view.cooldown_refusals = n_cooldown;
+    long long now = (long long)time(NULL);
+    for (int i = 0; i < nlocks; i++) {
+        snprintf(view.holder[i], sizeof(view.holder[i]), "%s", locks[i].tech);
+        view.since[i] = (int32_t)locks[i].placed;
+        view.cooldown_left[i] = locks[i].cooldown_until > now ? (int32_t)(locks[i].cooldown_until - now) : 0;
+    }
+    view.nevents = ev_count;
+    for (int k = 0; k < ev_count; k++)
+        view.ev[k] = events[(ev_next - 1 - k + NEVENTS) % NEVENTS];
+}
+
 static int l_devctl(resmgr_context_t *ctp, io_devctl_t *msg, RESMGR_OCB_T *ocb)
 {
     int st = iofunc_devctl_default(ctp, msg, ocb);
@@ -354,6 +440,14 @@ static int l_devctl(resmgr_context_t *ctp, io_devctl_t *msg, RESMGR_OCB_T *ocb)
     pid_t pid;
     uid_t euid;
     sender(ctp, &pid, &euid);
+    if (msg->i.dcmd == DCMD_HVL_VIEW) { /* larger than the receive buffer: reply in two parts */
+        do_view();
+        memset(&msg->o, 0, sizeof(msg->o));
+        msg->o.nbytes = sizeof(view);
+        SETIOV(ctp->iov + 0, &msg->o, sizeof(msg->o));
+        SETIOV(ctp->iov + 1, &view, sizeof(view));
+        return _RESMGR_NPARTS(2);
+    }
     if (msg->i.nbytes < sizeof(hvl_req_t)) {
         LOG(WHO, "EV=malformed pid=%d uid=%d(%s) nbytes=%u", pid, (int)euid, uid_name(euid),
             (unsigned)msg->i.nbytes);
@@ -370,11 +464,25 @@ static int l_devctl(resmgr_context_t *ctp, io_devctl_t *msg, RESMGR_OCB_T *ocb)
 
     hvl_reply_t rep;
     memset(&rep, 0, sizeof(rep));
+    char what[40];
     switch (msg->i.dcmd) {
-    case DCMD_HVL_LOCK:      do_lock(&q, pid, euid, &rep); break;
-    case DCMD_HVL_UNLOCK:    do_unlock(&q, pid, euid, &rep); break;
-    case DCMD_HVL_REQ_CLOSE: do_close(&q, pid, euid, &rep); break;
-    case DCMD_HVL_STATUS:    do_status(&rep); break;
+    case DCMD_HVL_LOCK:
+        do_lock(&q, pid, euid, &rep);
+        snprintf(what, sizeof(what), "place lock: %s", q.tech);
+        add_event(euid, what, rep.granted ? "DONE" : "REFUSED", rep.reason);
+        break;
+    case DCMD_HVL_UNLOCK:
+        do_unlock(&q, pid, euid, &rep);
+        snprintf(what, sizeof(what), "remove lock: %s", q.tech);
+        add_event(euid, what, rep.granted ? "DONE" : "REFUSED", rep.reason);
+        break;
+    case DCMD_HVL_REQ_CLOSE:
+        do_close(&q, pid, euid, &rep);
+        add_event(euid, q.why, rep.granted ? "GRANTED" : "REFUSED", rep.reason);
+        break;
+    case DCMD_HVL_STATUS:
+        do_status(&rep);
+        break;
     default:
         return ENOTTY;
     }
@@ -395,7 +503,7 @@ int main(void)
     }
     resmgr_attr_t ra;
     memset(&ra, 0, sizeof(ra));
-    ra.nparts_max = 1;
+    ra.nparts_max = 2;
     ra.msg_max_size = 2048;
     iofunc_func_init(_RESMGR_CONNECT_NFUNCS, &cfuncs, _RESMGR_IO_NFUNCS, &iofuncs);
     iofuncs.devctl = l_devctl;

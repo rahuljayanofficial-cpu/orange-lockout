@@ -1,0 +1,169 @@
+1797182347.023 scan EV=start pid=978975 uid=3005(scan-tool)
+1797182347.025 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182347.026 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182348.130 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182348.132 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182349.237 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182349.238 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182350.342 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182350.343 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182351.447 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182351.449 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182352.552 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182352.553 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182353.661 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182353.665 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182354.769 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182354.770 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182355.873 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182355.875 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182356.978 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182356.980 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182358.085 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182358.087 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182359.192 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182359.193 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182360.296 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182360.298 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182361.402 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182361.404 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182362.508 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182362.509 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182363.612 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182363.613 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182364.717 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182364.718 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182365.820 scan EV=close_req result=NO_ANSWER reason=lock-service-gone errno=9
+1797182365.822 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182366.926 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182366.928 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182368.030 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182368.032 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182369.136 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182369.138 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182370.242 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182370.244 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182371.348 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182371.350 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182372.454 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182372.455 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182373.559 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182373.561 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182374.665 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182374.669 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182375.777 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182375.781 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182376.886 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182376.887 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182377.992 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182377.995 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182379.102 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182379.106 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182380.220 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182380.224 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182381.330 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182381.334 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182382.439 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182382.444 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182383.552 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182383.556 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182384.659 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182384.661 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182385.765 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): power stays off"
+1797182385.769 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182386.874 scan EV=close_req result=NO_ANSWER reason=lock-service-gone errno=9
+1797182386.877 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182387.983 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182387.988 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182389.097 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182389.104 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182390.208 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182390.212 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182391.317 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182391.321 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182392.427 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182392.430 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182393.537 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182393.540 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182394.644 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182394.646 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182395.749 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182395.750 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182396.854 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182396.856 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182397.960 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182397.961 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182399.066 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182399.067 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182400.172 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182400.174 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182401.277 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182401.278 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182402.382 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182402.383 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182403.487 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182403.488 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182404.592 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182404.593 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182405.697 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): power stays off"
+1797182405.699 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182406.802 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation 300 ohm/V is below 500: power stays off"
+1797182406.803 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182407.907 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation 300 ohm/V is below 500: power stays off"
+1797182407.908 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182409.013 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation 300 ohm/V is below 500: power stays off"
+1797182409.014 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182410.119 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation 300 ohm/V is below 500: power stays off"
+1797182410.120 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182411.225 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation 300 ohm/V is below 500: power stays off"
+1797182411.227 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182412.332 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation 300 ohm/V is below 500: power stays off"
+1797182412.333 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182413.437 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation 300 ohm/V is below 500: power stays off"
+1797182413.438 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182414.542 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation 300 ohm/V is below 500: power stays off"
+1797182414.543 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182415.647 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation 300 ohm/V is below 500: power stays off"
+1797182415.648 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182416.753 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation 300 ohm/V is below 500: power stays off"
+1797182416.755 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182417.858 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation 300 ohm/V is below 500: power stays off"
+1797182417.860 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182418.965 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation 300 ohm/V is below 500: power stays off"
+1797182418.966 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182420.070 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation 300 ohm/V is below 500: power stays off"
+1797182420.072 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182421.175 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation 300 ohm/V is below 500: power stays off"
+1797182421.176 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182422.280 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation 300 ohm/V is below 500: power stays off"
+1797182422.282 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182423.386 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="no locks, insulation 650 ohm/V: contactors closed"
+1797182423.388 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182424.490 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182424.492 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182425.594 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182425.596 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182426.700 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182426.701 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182427.805 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182427.808 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182428.913 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182428.914 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182430.018 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182430.019 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182431.123 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182431.124 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182432.228 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182432.229 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182433.332 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182433.334 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182434.437 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182434.439 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182435.542 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182435.543 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182436.648 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182436.650 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182437.755 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182437.756 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182438.861 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182438.862 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)

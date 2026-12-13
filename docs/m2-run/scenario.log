@@ -1,0 +1,45 @@
+1797182346.655 scenario start: asha and ben are about to work on the car 
+1797182346.709 scenario status: contactors=OPEN insulation=650 controller_pid=884761 
+1797182346.730 scenario asha and ben place their locks from the tablet page 
+1797182346.788 tablet-client EV=POST path=/api/lock tech=asha answer={"ok":true,"locks":1,"reason":"lock placed by asha; 1 lock(s) on; contactors OPEN"}
+1797182346.832 tablet-client EV=POST path=/api/lock tech=ben answer={"ok":true,"locks":2,"reason":"lock placed by ben; 2 lock(s) on; contactors OPEN"}
+1797182346.883 scenario status: contactors=OPEN insulation=650 controller_pid=884761 
+1797182346.904 scenario the car wakes: 12 V top-up and cabin warming on a timer; the owner's app and a scan tool ask too 
+1797182353.084 scenario status: contactors=OPEN insulation=650 controller_pid=884761 
+1797182353.141 scenario page snapshot: locked 
+1797182365.218 scenario fault 1: kill -9 the lock service (pid 884761) with 2 locks on 
+1797182369.297 scenario after the lock service restart 
+1797182369.344 scenario status: contactors=OPEN insulation=650 controller_pid=1077273 
+1797182369.368 tablet EV=status tech=- uid=3006(tablet) result=DONE reason="locks=2 holders=asha,ben contactors=OPEN insulation=650"
+1797182369.416 scenario fault 2: kill -9 the contactor driver (pid 872472) with 2 locks on 
+1797182373.492 scenario after the contactor driver restart 
+1797182373.539 scenario status: contactors=OPEN insulation=650 controller_pid=0 
+1797182373.569 tablet EV=status tech=- uid=3006(tablet) result=DONE reason="locks=2 holders=asha,ben contactors=OPEN insulation=650"
+1797182373.592 scenario three wrong PINs for asha's lock from the tablet page 
+1797182373.636 tablet-client EV=POST path=/api/unlock tech=asha answer={"ok":false,"locks":2,"reason":"that PIN does not open asha's lock (1 of 3)"}
+1797182373.680 tablet-client EV=POST path=/api/unlock tech=asha answer={"ok":false,"locks":2,"reason":"that PIN does not open asha's lock (2 of 3)"}
+1797182373.724 tablet-client EV=POST path=/api/unlock tech=asha answer={"ok":false,"locks":2,"reason":"wrong PIN: asha's lock refuses unlocks for 30 s"}
+1797182373.748 scenario asha's right PIN during the pause 
+1797182373.783 tablet-client EV=POST path=/api/unlock tech=asha answer={"ok":false,"locks":2,"reason":"too many wrong PINs: no unlocks for 30 s"}
+1797182373.804 scenario the scan tool's user sends asha's unlock straight to the lock service 
+1797182373.830 tablet EV=unlock tech=asha uid=3005(scan-tool) result=REFUSED reason="only the technicians' tablet service may remove locks"
+1797182373.888 scenario page snapshot: pin-pause 
+1797182385.974 scenario ben removes his own lock 
+1797182386.126 tablet-client EV=POST path=/api/unlock tech=ben answer={"ok":true,"locks":1,"reason":"lock of ben removed; 1 lock(s) still on (asha)"}
+1797182386.282 scenario fault 3: kill -9 the lock service (pid 1077273) with 1 lock on, during the PIN pause 
+1797182390.475 scenario after the lock service restart 
+1797182390.609 scenario status: contactors=OPEN insulation=650 controller_pid=1331225 
+1797182390.700 tablet EV=status tech=- uid=3006(tablet) result=DONE reason="locks=1 holders=asha contactors=OPEN insulation=650"
+1797182390.762 scenario asha's right PIN again, still during the pause 
+1797182390.850 tablet-client EV=POST path=/api/unlock tech=asha answer={"ok":false,"locks":1,"reason":"too many wrong PINs: no unlocks for 13 s"}
+1797182390.906 scenario insulation reading falls to 300 
+1797182390.972 scenario waiting for the PIN pause to end 
+1797182406.081 scenario asha removes the last lock 
+1797182406.130 tablet-client EV=POST path=/api/unlock tech=asha answer={"ok":true,"locks":0,"reason":"lock of asha removed; 0 lock(s) still on (-)"}
+1797182411.218 scenario status: contactors=OPEN insulation=300 controller_pid=1331225 
+1797182411.280 scenario page snapshot: insulation-low 
+1797182423.340 scenario insulation reading back to 650 
+1797182427.423 scenario status: contactors=CLOSED insulation=650 controller_pid=1331225 
+1797182427.479 scenario page snapshot: power-on 
+1797182439.540 scenario end: stopping requesters and services 
+1797182441.616 scenario done 

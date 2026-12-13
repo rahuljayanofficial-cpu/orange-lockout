@@ -1,5 +1,6 @@
 /*
- * keeper.c - starts the contactor driver and the lock service, and restarts
+ * keeper.c - starts the contactor driver, the lock service and the tablet
+ * service, and restarts
  * whichever dies. Each child's output goes to <logdir>/<name>.log and its pid
  * to <logdir>/<name>.pid.
  *
@@ -19,7 +20,7 @@
 #define WHO "keeper"
 
 static const char *bindir, *logdir;
-static pid_t pid_contactor, pid_lockd;
+static pid_t pid_contactor, pid_lockd, pid_tablet;
 static volatile sig_atomic_t stopping;
 
 static void on_term(int sig)
@@ -81,6 +82,7 @@ int main(int argc, char **argv)
     pid_contactor = start("contactor");
     wait_for(PATH_STATUS); /* anyone may stat this one; the command path refuses all but the lock service */
     pid_lockd = start("lockd");
+    pid_tablet = start("tablet");
 
     while (!stopping) {
         int st;
@@ -90,7 +92,7 @@ int main(int argc, char **argv)
                 continue;
             break;
         }
-        const char *name = p == pid_lockd ? "lockd" : p == pid_contactor ? "contactor" : "other";
+        const char *name = p == pid_lockd ? "lockd" : p == pid_contactor ? "contactor" : p == pid_tablet ? "tablet" : "other";
         if (WIFSIGNALED(st))
             LOG(WHO, "EV=died child=%s pid=%d signal=%d", name, p, WTERMSIG(st));
         else
@@ -103,11 +105,15 @@ int main(int argc, char **argv)
             wait_for(PATH_STATUS); /* anyone may stat this one; the command path refuses all but the lock service */
         } else if (p == pid_lockd) {
             pid_lockd = start("lockd");
+        } else if (p == pid_tablet) {
+            pid_tablet = start("tablet");
         }
     }
     LOG(WHO, "EV=stopping");
     if (pid_lockd > 0)
         kill(pid_lockd, SIGTERM);
+    if (pid_tablet > 0)
+        kill(pid_tablet, SIGTERM);
     if (pid_contactor > 0)
         kill(pid_contactor, SIGTERM);
     return 0;

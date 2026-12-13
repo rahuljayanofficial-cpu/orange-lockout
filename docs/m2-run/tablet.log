@@ -1,0 +1,10 @@
+1797182345.611 tablet EV=start pid=884763 uid=3006(tablet) port=8080
+1797182346.785 tablet EV=http_lock tech=asha result=DONE reason="lock placed by asha; 1 lock(s) on; contactors OPEN"
+1797182346.828 tablet EV=http_lock tech=ben result=DONE reason="lock placed by ben; 2 lock(s) on; contactors OPEN"
+1797182373.632 tablet EV=http_unlock tech=asha result=REFUSED reason="that PIN does not open asha's lock (1 of 3)"
+1797182373.676 tablet EV=http_unlock tech=asha result=REFUSED reason="that PIN does not open asha's lock (2 of 3)"
+1797182373.720 tablet EV=http_unlock tech=asha result=REFUSED reason="wrong PIN: asha's lock refuses unlocks for 30 s"
+1797182373.780 tablet EV=http_unlock tech=asha result=REFUSED reason="too many wrong PINs: no unlocks for 30 s"
+1797182386.117 tablet EV=http_unlock tech=ben result=DONE reason="lock of ben removed; 1 lock(s) still on (asha)"
+1797182390.843 tablet EV=http_unlock tech=asha result=REFUSED reason="too many wrong PINs: no unlocks for 13 s"
+1797182406.126 tablet EV=http_unlock tech=asha result=DONE reason="lock of asha removed; 0 lock(s) still on (-)"

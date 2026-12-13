@@ -1,0 +1,10 @@
+1797182345.524 keeper EV=started child=contactor pid=872472
+1797182345.583 keeper EV=started child=lockd pid=884761
+1797182345.591 keeper EV=started child=tablet pid=884763
+1797182365.255 keeper EV=died child=lockd pid=884761 signal=9
+1797182365.563 keeper EV=started child=lockd pid=1077273
+1797182369.450 keeper EV=died child=contactor pid=872472 signal=9
+1797182369.763 keeper EV=started child=contactor pid=1151000
+1797182386.367 keeper EV=died child=lockd pid=1077273 signal=9
+1797182386.682 keeper EV=started child=lockd pid=1331225
+1797182439.548 keeper EV=stopping

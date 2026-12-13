@@ -1,10 +1,11 @@
 /*
  * requester.c - something in the car that wants high voltage back on.
  *
- *   requester bms|app|scan <period_ms>
+ *   requester bms|climate|app|scan <period_ms>
  *
  *   bms   the battery manager, waking to top up the 12 V battery
- *   app   the owner's app link, asking to warm the cabin
+ *   climate  the climate controller, waking on its departure timer to warm the cabin
+ *   app   the owner's app link, asking to warm the cabin now
  *   scan  a scan tool asking to close the contactors; it also tries to open
  *         the contactor driver directly, which must fail
  *
@@ -23,7 +24,7 @@
 int main(int argc, char **argv)
 {
     if (argc != 3) {
-        fprintf(stderr, "usage: requester bms|app|scan <period_ms>\n");
+        fprintf(stderr, "usage: requester bms|climate|app|scan <period_ms>\n");
         return 2;
     }
     const char *role = argv[1];
@@ -33,9 +34,12 @@ int main(int argc, char **argv)
     if (strcmp(role, "bms") == 0) {
         uid = UID_BMS;
         why = "12 V battery top-up";
+    } else if (strcmp(role, "climate") == 0) {
+        uid = UID_CLIMATE;
+        why = "departure timer: warm the cabin";
     } else if (strcmp(role, "app") == 0) {
         uid = UID_APP;
-        why = "cabin warming from the owner's app";
+        why = "owner's app: warm the cabin now";
     } else if (strcmp(role, "scan") == 0) {
         uid = UID_SCAN;
         why = "scan tool: close contactors";

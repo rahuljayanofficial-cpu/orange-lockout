@@ -6,12 +6,14 @@ ARCH ?= x86_64
 CC = qcc
 CFLAGS = -Vgcc_nto$(ARCH) -O2 -Wall
 OUT = build-$(ARCH)
-BINS = contactor lockd keeper requester hvtech
+BINS = contactor lockd keeper requester hvtech tablet
 
 all: $(addprefix $(OUT)/,$(BINS))
 
+$(OUT)/tablet: LDLIBS = -lsocket
+
 $(OUT)/%: src/%.c src/hv.h | $(OUT)
-	$(CC) $(CFLAGS) -o $@ $<
+	$(CC) $(CFLAGS) -o $@ $< $(LDLIBS)
 
 $(OUT):
 	-mkdir $(OUT)

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orange Lockout</title>
+<style>
+:root{--bg:#0e1318;--card:#171e25;--line:#26303a;--text:#e9eef3;--muted:#8d99a6;--orange:#ff7a1a;--green:#2fbf71;--amber:#f2b33d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{display:flex;align-items:baseline;gap:12px;padding:14px 24px;border-bottom:1px solid var(--line)}
+header h1{font-size:18px;margin:0;color:var(--orange)}
+header span{color:var(--muted);font-size:14px}
+#banner{margin:16px 24px;padding:16px 22px;border-radius:12px;background:#15261c;border:2px solid var(--green)}
+#banner.on{background:#2c1a0c;border-color:var(--orange)}
+#banner.idle{background:#1c2127;border-color:var(--muted)}
+#banner b{display:block;font-size:30px;letter-spacing:.02em}
+#banner small{font-size:16px;opacity:.9}
+main{display:grid;grid-template-columns:400px 1fr;gap:16px;padding:0 24px 24px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 10px}
+.lock{display:flex;align-items:center;gap:8px;padding:10px 0;border-top:1px solid var(--line)}
+.lock:first-child{border-top:0}
+.lock .who{flex:1}
+.lock .who b{font-size:19px}
+.lock .sub{color:var(--muted);font-size:13px}
+.lock .sub.pause{color:var(--amber)}
+input{background:var(--bg);border:1px solid var(--line);color:var(--text);border-radius:8px;padding:8px 10px;font-size:15px;width:90px}
+input.name{width:150px}
+button{background:var(--orange);color:#1a0d02;border:0;border-radius:8px;padding:9px 12px;font-weight:700;font-size:14px;cursor:pointer}
+button.ghost{background:transparent;color:var(--text);border:1px solid #3a4652}
+form{display:flex;gap:8px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+#msg{min-height:22px;margin-top:10px;font-size:14px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin-bottom:16px}
+.kv span:nth-child(odd){color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td{padding:6px;border-top:1px solid var(--line);vertical-align:top}
+td.t{color:var(--muted);white-space:nowrap;width:1%}
+td.r{width:42%}
+.badge{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:700}
+.REFUSED{border:1px solid var(--amber);color:var(--amber)}
+.GRANTED{background:var(--orange);color:#1a0d02}
+.DONE{border:1px solid var(--muted);color:var(--muted)}
+.counts{display:flex;gap:22px;margin-top:12px;color:var(--muted);font-size:13px}
+.counts b{color:var(--text);font-size:20px;display:block}
+.muted{color:var(--muted)}
+</style>
+</head>
+<body>
+<header><h1>Orange Lockout</h1><span>high-voltage locks for this car, kept by its QNX gateway</span></header>
+<div id="banner" class="idle"><b id="bannerTitle">Connecting to the car</b><small id="bannerText"></small></div>
+<main>
+<section>
+<h2>Locks on this car</h2>
+<div id="locks"></div>
+<form id="placeForm"><input class="name" id="pname" placeholder="your name" autocomplete="off"><input id="ppin" placeholder="PIN" type="password" inputmode="numeric" autocomplete="off"><button>Place my lock</button></form>
+<div id="msg"></div>
+</section>
+<section>
+<h2>The car</h2>
+<div class="kv" id="car"></div>
+<h2>Requests to switch high voltage on, and lock changes</h2>
+<table id="events"></table>
+<div class="counts" id="counts"></div>
+<div class="muted" style="font-size:12px;margin-top:6px">Counts since the lock service last started.</div>
+</section>
+</main>
+<script>
+const nice = {'battery-manager':'Battery manager','climate-timer':'Climate timer','owners-app':"Owner's app",'scan-tool':'Scan tool','tablet':'Tablet','unknown':'Unknown sender'};
+const $ = id => document.getElementById(id);
+let lockKey = null;
+function el(tag, cls, text){ const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+function clock(ms){ return new Date(ms).toLocaleTimeString([], {hour:'2-digit', minute:'2-digit', second:'2-digit', hour12:false}); }
+async function act(path, name, pin){
+  try {
+    const r = await fetch(path, {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams({name, pin})});
+    const j = await r.json();
+    $('msg').textContent = (j.ok ? 'Done: ' : 'Refused: ') + j.reason;
+    $('msg').style.color = j.ok ? 'var(--green)' : 'var(--amber)';
+  } catch (e) { $('msg').textContent = 'No answer from the car.'; }
+  refresh();
+}
+function renderLocks(s){
+  const key = s.locks.map(l => l.tech).join(',');
+  if (key !== lockKey) {            // rebuild only when the set of locks changes, so typed PINs survive
+    lockKey = key;
+    const box = $('locks'); box.textContent = '';
+    if (!s.locks.length) box.appendChild(el('div', 'muted', 'No locks on this car.'));
+    for (const l of s.locks) {
+      const row = el('div', 'lock'); row.dataset.tech = l.tech;
+      const who = el('div', 'who'); who.appendChild(el('b', '', l.tech)); who.appendChild(el('div', 'sub', ''));
+      const pin = el('input'); pin.type = 'password'; pin.placeholder = 'PIN'; pin.inputMode = 'numeric'; pin.autocomplete = 'off';
+      const b = el('button', 'ghost', 'Remove my lock');
+      b.onclick = () => { act('/api/unlock', l.tech, pin.value); pin.value = ''; };
+      row.append(who, pin, b); box.appendChild(row);
+    }
+  }
+  for (const l of s.locks) {
+    const sub = document.querySelector('.lock[data-tech="' + l.tech + '"] .sub');
+    if (!sub) continue;
+    sub.textContent = 'locked since ' + clock(l.since * 1000) + (l.cooldown ? ' · too many wrong PINs: no unlocks for ' + l.cooldown + ' s' : '');
+    sub.className = l.cooldown ? 'sub pause' : 'sub';
+  }
+}
+function render(s){
+  const on = s.contactors === 'CLOSED', n = s.locks.length;
+  $('banner').className = on ? 'on' : (n ? '' : 'idle');
+  $('bannerTitle').textContent = on ? 'HIGH VOLTAGE ON' : 'HIGH VOLTAGE OFF';
+  let text = on ? 'Contactors closed. Keep clear of the orange cables.'
+    : n ? 'Locked by ' + s.locks.map(l => l.tech).join(', ') + '. Every request to switch it on is refused.'
+    : s.insulation >= 0 && s.insulation < s.min ? 'No locks, but the insulation reading is below ' + s.min + ' ohm/V: it stays off.'
+    : 'No locks. The car may switch high voltage on when asked.';
+  if (!s.lockService) text += ' The lock service is restarting; nothing can switch it on meanwhile.';
+  $('bannerText').textContent = text;
+  renderLocks(s);
+  const car = $('car'); car.textContent = '';
+  for (const [k, v] of [['Contactors', s.driver ? (on ? 'closed' : 'open') : 'driver restarting, relays open'],
+                         ['Insulation', s.insulation >= 0 ? s.insulation + ' ohm/V (' + (s.insulation >= s.min ? 'safe from ' : 'too low, safe from ') + s.min + ')' : 'no reading'],
+                         ['Lock service', s.lockService ? 'running' : 'restarting']]) {
+    car.append(el('span', '', k), el('span', '', v));
+  }
+  const t = $('events'); t.textContent = '';
+  for (const e of s.events.slice(0, 9)) {
+    const tr = el('tr');
+    const who = el('td'); who.append(el('b', '', nice[e.who] || e.who), el('div', 'muted', e.what));
+    const res = el('td', 'r'); res.append(el('span', 'badge ' + e.result, e.result), el('div', 'muted', e.reason));
+    tr.append(el('td', 't', clock(e.t)), who, res); t.appendChild(tr);
+  }
+  const c = s.counts || {}; const box = $('counts'); box.textContent = '';
+  for (const [k, v] of [['refused while locked', c.refusedLocked], ['refused, insulation low', c.refusedInsulation], ['wrong PINs', c.wrongPins], ['refused during a PIN pause', c.cooldownRefusals]]) {
+    const d = el('div'); d.append(el('b', '', String(v ?? 0)), document.createTextNode(k)); box.appendChild(d);
+  }
+}
+async function refresh(){
+  try { const r = await fetch('/api/state', {cache:'no-store'}); render(await r.json()); }
+  catch (e) { $('bannerTitle').textContent = 'No answer from the car'; }
+}
+$('placeForm').onsubmit = ev => { ev.preventDefault(); act('/api/lock', $('pname').value.trim().toLowerCase(), $('ppin').value); $('ppin').value = ''; };
+setInterval(refresh, 1000); refresh();
+</script>
+</body>
+</html>
