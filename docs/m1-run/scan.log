@@ -1,0 +1,55 @@
+1797181394.963 scan EV=start pid=880668 uid=3005(scan-tool)
+1797181394.965 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): contactors stay open"
+1797181394.966 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181396.070 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): contactors stay open"
+1797181396.072 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181397.176 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): contactors stay open"
+1797181397.177 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181398.281 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): contactors stay open"
+1797181398.283 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181399.387 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): contactors stay open"
+1797181399.388 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181400.491 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): contactors stay open"
+1797181400.492 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181401.596 scan EV=close_req result=NO_ANSWER reason=lock-service-gone errno=9
+1797181401.598 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181402.702 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): contactors stay open"
+1797181402.703 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181403.808 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): contactors stay open"
+1797181403.809 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181404.913 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): contactors stay open"
+1797181404.914 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181406.018 scan EV=close_req result=REFUSED locks=2 contactors=OPEN reason="2 lock(s) on (asha,ben): contactors stay open"
+1797181406.020 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181407.123 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): contactors stay open"
+1797181407.125 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181408.229 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): contactors stay open"
+1797181408.231 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181409.336 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): contactors stay open"
+1797181409.338 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181410.441 scan EV=close_req result=NO_ANSWER reason=lock-service-gone errno=9
+1797181410.443 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181411.548 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): contactors stay open"
+1797181411.550 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181412.653 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): contactors stay open"
+1797181412.655 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181413.759 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (asha): contactors stay open"
+1797181413.761 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181414.866 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation reading 300 ohm/V is below 500: contactors stay open"
+1797181414.868 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181415.972 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation reading 300 ohm/V is below 500: contactors stay open"
+1797181415.973 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181417.077 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation reading 300 ohm/V is below 500: contactors stay open"
+1797181417.078 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181418.182 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation reading 300 ohm/V is below 500: contactors stay open"
+1797181418.184 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181419.288 scan EV=close_req result=REFUSED locks=0 contactors=OPEN reason="insulation reading 300 ohm/V is below 500: contactors stay open"
+1797181419.290 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181420.393 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797181420.395 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181421.498 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797181421.499 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181422.602 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797181422.604 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797181423.707 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797181423.708 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)

@@ -54,6 +54,7 @@ def main():
     crashes = []
     insulation_refused = granted_after = 0
     last_unlock_t = None
+    already = 0
     lost = []  # (time, contactor state) each time the driver lost its controller
 
     for t, who, e, kv in ev:
@@ -90,6 +91,8 @@ def main():
                 insulation_refused += 1
             elif res == "GRANTED":
                 granted_after += 1
+                if kv.get("reason") == "already-closed":
+                    already += 1
         elif who == "contactor" and e == "state" and kv.get("to") == "CLOSED":
             closes.append((t, locks))
             if locks > 0:
@@ -121,7 +124,7 @@ def main():
         if c["restored"] is not None and c["restored"] != c["locks"]:
             broken.append("crash at %.3f: %d locks before, %d restored" % (c["t"], c["locks"], c["restored"]))
 
-    print("Orange Lockout run: %s" % os.path.abspath(d))
+    print("Orange Lockout run: %s" % d)
     print("close requests while a lock was on: %d, refused: %d" % (close_locked, close_locked_refused))
     for f, (n, r) in sorted(by_from.items()):
         print("    from %-16s %d asked, %d refused" % (f, n, r))
@@ -134,7 +137,7 @@ def main():
         print("lock-service crash %d (signal %s) with %d lock(s) on: contactors held %s; restarted with %s lock(s) (%s)"
               % (i, c["signal"], c["locks"], c.get("held"), c["restored"], c.get("holders")))
     print("close requests refused after the last lock for a low insulation reading: %d" % insulation_refused)
-    print("close requests granted with no lock on: %d" % granted_after)
+    print("close requests granted with no lock on: %d (%d found them already closed)" % (granted_after, already))
     print("contactor closings: %d, with a lock on: %d" % (len(closes), closed_while_locked))
     if closes and last_unlock_t is not None:
         print("first closing came %s the last lock was removed" % ("after" if closes[0][0] > last_unlock_t else "BEFORE"))

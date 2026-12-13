@@ -1,0 +1,17 @@
+Orange Lockout run: docs/m1-run
+close requests while a lock was on: 63, refused: 63
+    from battery-manager  27 asked, 27 refused
+    from owners-app       20 asked, 20 refused
+    from scan-tool        16 asked, 16 refused
+close requests with no lock service to answer (during restarts): 6, none granted
+unlocks with a wrong PIN or from the wrong sender: 3, refused: 3
+unlocks by the lock's own technician: 2, done
+direct opens of the contactor driver by the scan tool: 27, refused: 27
+commands the contactor driver refused (not the controller): 0
+lock-service crash 1 (signal 9) with 2 lock(s) on: contactors held OPEN; restarted with 2 lock(s) (asha,ben)
+lock-service crash 2 (signal 9) with 1 lock(s) on: contactors held OPEN; restarted with 1 lock(s) (asha)
+close requests refused after the last lock for a low insulation reading: 18
+close requests granted with no lock on: 15 (14 found them already closed)
+contactor closings: 1, with a lock on: 0
+first closing came after the last lock was removed
+rules broken: 0

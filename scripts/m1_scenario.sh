@@ -39,10 +39,7 @@ status
 
 note "crash 1: kill -9 the lock service (pid $(cat $L/lockd.pid)) with 2 locks on"
 kill -9 "$(cat $L/lockd.pid)"
-sleep 1
-note "during the outage"
-status
-sleep 4
+sleep 5
 note "after the restart"
 status
 tech status

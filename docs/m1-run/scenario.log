@@ -1,0 +1,29 @@
+1797181394.668 scenario start: asha and ben are about to work on the car 
+1797181394.720 scenario status: contactors=OPEN insulation=650 controller_pid=806937 
+1797181394.765 tablet EV=lock tech=asha uid=3006(tablet) result=DONE reason="lock placed by asha; 1 lock(s) on; contactors OPEN"
+1797181394.798 tablet EV=lock tech=ben uid=3006(tablet) result=DONE reason="lock placed by ben; 2 lock(s) on; contactors OPEN"
+1797181394.850 scenario status: contactors=OPEN insulation=650 controller_pid=806937 
+1797181394.873 scenario the car wakes: battery manager, owner's app and scan tool start asking to close 
+1797181401.025 scenario status: contactors=OPEN insulation=650 controller_pid=806937 
+1797181401.073 scenario crash 1: kill -9 the lock service (pid 806937) with 2 locks on 
+1797181406.152 scenario after the restart 
+1797181406.204 scenario status: contactors=OPEN insulation=650 controller_pid=966681 
+1797181406.227 tablet EV=status tech=- uid=3006(tablet) result=DONE reason="locks=2 holders=asha,ben contactors=OPEN insulation=650"
+1797181406.249 scenario unlock attempts that must fail 
+1797181406.274 tablet EV=unlock tech=asha uid=3006(tablet) result=REFUSED reason="that PIN does not open asha's lock"
+1797181406.300 tablet EV=unlock tech=asha uid=3006(tablet) result=REFUSED reason="that PIN does not open asha's lock"
+1797181406.334 tablet EV=unlock tech=asha uid=3005(scan-tool) result=REFUSED reason="only the technicians' tablet service may remove locks"
+1797181406.363 scenario ben removes his own lock 
+1797181406.408 tablet EV=unlock tech=ben uid=3006(tablet) result=DONE reason="lock of ben removed; 1 lock(s) still on (asha)"
+1797181409.496 scenario crash 2: kill -9 the lock service (pid 966681) with 1 lock on 
+1797181414.577 scenario after the restart 
+1797181414.639 scenario status: contactors=OPEN insulation=650 controller_pid=1097753 
+1797181414.672 tablet EV=status tech=- uid=3006(tablet) result=DONE reason="locks=1 holders=asha contactors=OPEN insulation=650"
+1797181414.703 scenario insulation reading falls to 300 
+1797181414.736 scenario asha removes the last lock 
+1797181414.780 tablet EV=unlock tech=asha uid=3006(tablet) result=DONE reason="lock of asha removed; 0 lock(s) still on (-)"
+1797181419.864 scenario status: contactors=OPEN insulation=300 controller_pid=1097753 
+1797181419.886 scenario insulation reading back to 650 
+1797181423.968 scenario status: contactors=CLOSED insulation=650 controller_pid=1097753 
+1797181423.989 scenario end: stopping requesters and services 
+1797181426.057 scenario done 

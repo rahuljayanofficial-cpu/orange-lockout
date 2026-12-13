@@ -1,0 +1,106 @@
+1797181393.749 lockd EV=start pid=806937 uid=3002 restored_locks=0 holders=- contactors=OPEN
+1797181394.764 lockd EV=lock tech=asha by_pid=839703 by_uid=3006(tablet) result=OK locks=1 contactors=OPEN
+1797181394.797 lockd EV=lock tech=ben by_pid=847895 by_uid=3006(tablet) result=OK locks=2 contactors=OPEN
+1797181394.938 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181394.961 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181394.964 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181395.644 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181395.867 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181396.069 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181396.348 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181396.770 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181397.051 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181397.175 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181397.674 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181397.754 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181398.280 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181398.456 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181398.579 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181399.160 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181399.386 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181399.481 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181399.864 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181400.384 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181400.490 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181400.567 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181401.437 lockd EV=start pid=966681 uid=3002 restored_locks=2 holders=asha,ben contactors=OPEN
+1797181401.973 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181402.191 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181402.676 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181402.701 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181403.095 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181403.379 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181403.807 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181403.997 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181404.083 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181404.786 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181404.902 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181404.912 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181405.489 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181405.805 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181406.018 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181406.192 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=2 holders=asha,ben result=REFUSED reason=locked
+1797181406.273 lockd EV=unlock tech=asha by_pid=1015835 result=REFUSED reason=pin-mismatch locks=2
+1797181406.299 lockd EV=unlock tech=asha by_pid=1024027 result=REFUSED reason=pin-mismatch locks=2
+1797181406.333 lockd EV=unlock tech=asha by_pid=1032219 by_uid=3005(scan-tool) result=REFUSED reason=wrong-sender locks=2
+1797181406.406 lockd EV=unlock tech=ben by_pid=1048603 result=OK locks=1 holders=asha
+1797181406.709 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=1 holders=asha result=REFUSED reason=locked
+1797181406.896 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=asha result=REFUSED reason=locked
+1797181407.122 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=1 holders=asha result=REFUSED reason=locked
+1797181407.600 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=asha result=REFUSED reason=locked
+1797181407.612 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=1 holders=asha result=REFUSED reason=locked
+1797181408.228 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=1 holders=asha result=REFUSED reason=locked
+1797181408.304 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=asha result=REFUSED reason=locked
+1797181408.515 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=1 holders=asha result=REFUSED reason=locked
+1797181409.007 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=asha result=REFUSED reason=locked
+1797181409.335 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=1 holders=asha result=REFUSED reason=locked
+1797181409.418 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=1 holders=asha result=REFUSED reason=locked
+1797181409.864 lockd EV=start pid=1097753 uid=3002 restored_locks=1 holders=asha contactors=OPEN
+1797181410.415 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=asha result=REFUSED reason=locked
+1797181411.119 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=asha result=REFUSED reason=locked
+1797181411.224 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=1 holders=asha result=REFUSED reason=locked
+1797181411.547 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=1 holders=asha result=REFUSED reason=locked
+1797181411.824 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=asha result=REFUSED reason=locked
+1797181412.128 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=1 holders=asha result=REFUSED reason=locked
+1797181412.528 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=asha result=REFUSED reason=locked
+1797181412.652 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=1 holders=asha result=REFUSED reason=locked
+1797181413.032 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=1 holders=asha result=REFUSED reason=locked
+1797181413.231 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=asha result=REFUSED reason=locked
+1797181413.758 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=1 holders=asha result=REFUSED reason=locked
+1797181413.933 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=asha result=REFUSED reason=locked
+1797181413.937 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=1 holders=asha result=REFUSED reason=locked
+1797181414.637 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=asha result=REFUSED reason=locked
+1797181414.779 lockd EV=unlock tech=asha by_pid=1155099 result=OK locks=0 holders=-
+1797181414.843 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181414.865 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181415.341 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181415.748 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181415.971 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181416.045 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181416.653 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181416.748 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181417.076 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181417.451 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181417.557 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181418.155 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181418.181 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181418.459 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181418.858 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181419.287 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181419.363 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181419.561 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 insulation=300 result=REFUSED reason=insulation
+1797181420.267 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 insulation=650 result=GRANTED contactors=CLOSED
+1797181420.268 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=0 result=GRANTED reason=already-closed
+1797181420.393 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797181420.970 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797181421.172 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=0 result=GRANTED reason=already-closed
+1797181421.497 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797181421.674 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797181422.076 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=0 result=GRANTED reason=already-closed
+1797181422.378 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797181422.601 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797181422.980 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=0 result=GRANTED reason=already-closed
+1797181423.081 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797181423.706 lockd EV=close_req from=scan-tool uid=3005 pid=880668 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797181423.785 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797181423.885 lockd EV=close_req from=owners-app uid=3004 pid=880666 why="cabin warming from the owner's app" locks=0 result=GRANTED reason=already-closed

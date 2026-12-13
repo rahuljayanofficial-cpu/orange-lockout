@@ -79,7 +79,7 @@ int main(int argc, char **argv)
     signal(SIGINT, on_term);
 
     pid_contactor = start("contactor");
-    wait_for(PATH_CONTACTOR);
+    wait_for(PATH_STATUS); /* anyone may stat this one; the command path refuses all but the lock service */
     pid_lockd = start("lockd");
 
     while (!stopping) {
@@ -100,7 +100,7 @@ int main(int argc, char **argv)
         usleep(300000); /* small pause so a crash loop cannot spin */
         if (p == pid_contactor) {
             pid_contactor = start("contactor");
-            wait_for(PATH_CONTACTOR);
+            wait_for(PATH_STATUS); /* anyone may stat this one; the command path refuses all but the lock service */
         } else if (p == pid_lockd) {
             pid_lockd = start("lockd");
         }
