@@ -1,0 +1,4 @@
+1797182899.677 keeper EV=started child=contactor pid=839704
+1797182899.740 keeper EV=started child=lockd pid=851993
+1797182899.758 keeper EV=started child=tablet pid=851995
+1797182962.970 keeper EV=stopping

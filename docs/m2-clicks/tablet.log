@@ -1,0 +1,4 @@
+1797182899.782 tablet EV=start pid=851995 uid=3006(tablet) port=8080
+1797182908.110 tablet EV=http_lock tech=chen result=DONE reason="lock placed by chen; 1 lock(s) on; contactors OPEN"
+1797182910.783 tablet EV=http_unlock tech=chen result=REFUSED reason="that PIN does not open chen's lock (1 of 3)"
+1797182912.725 tablet EV=http_unlock tech=chen result=DONE reason="lock of chen removed; 0 lock(s) still on (-)"

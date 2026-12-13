@@ -70,7 +70,7 @@ const nice = {'battery-manager':'Battery manager','climate-timer':'Climate timer
 const $ = id => document.getElementById(id);
 let lockKey = null;
 function el(tag, cls, text){ const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
-function clock(ms){ return new Date(ms).toLocaleTimeString([], {hour:'2-digit', minute:'2-digit', second:'2-digit', hour12:false}); }
+function clock(ms){ return new Date(ms).toLocaleTimeString([], {hour:'2-digit', minute:'2-digit', second:'2-digit', hourCycle:'h23'}); }
 async function act(path, name, pin){
   try {
     const r = await fetch(path, {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams({name, pin})});

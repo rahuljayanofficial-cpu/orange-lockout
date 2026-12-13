@@ -1,0 +1,268 @@
+1797182899.788 lockd EV=driver_connected locks=0 contactors=OPEN
+1797182899.789 lockd EV=start pid=851993 uid=3002 restored_locks=0 holders=- contactors=OPEN
+1797182900.882 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 insulation=650 result=GRANTED contactors=CLOSED
+1797182900.886 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182900.890 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182900.892 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182901.586 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182901.794 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182901.998 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182902.190 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182902.290 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182902.697 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182902.995 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182903.103 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182903.493 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182903.600 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182903.698 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182904.208 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182904.402 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182904.504 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182904.797 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182905.107 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182905.316 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182905.408 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182905.810 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182906.103 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182906.314 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182906.422 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182906.513 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182907.218 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182907.219 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182907.406 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182907.526 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182907.924 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182908.109 lockd EV=lock tech=chen by_pid=851995 by_uid=3006(tablet) result=OK locks=1 contactors=OPEN
+1797182908.123 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=1 holders=chen result=REFUSED reason=locked
+1797182908.629 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=chen result=REFUSED reason=locked
+1797182908.632 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=1 holders=chen result=REFUSED reason=locked
+1797182908.711 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=1 holders=chen result=REFUSED reason=locked
+1797182909.029 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=1 holders=chen result=REFUSED reason=locked
+1797182909.333 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=chen result=REFUSED reason=locked
+1797182909.738 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=1 holders=chen result=REFUSED reason=locked
+1797182909.932 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=1 holders=chen result=REFUSED reason=locked
+1797182910.014 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=1 holders=chen result=REFUSED reason=locked
+1797182910.036 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=chen result=REFUSED reason=locked
+1797182910.740 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=chen result=REFUSED reason=locked
+1797182910.782 lockd EV=unlock tech=chen by_pid=851995 result=REFUSED reason=pin-mismatch tries=1 cooldown=no locks=1
+1797182910.835 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=1 holders=chen result=REFUSED reason=locked
+1797182910.843 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=1 holders=chen result=REFUSED reason=locked
+1797182911.317 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=1 holders=chen result=REFUSED reason=locked
+1797182911.443 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=chen result=REFUSED reason=locked
+1797182911.740 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=1 holders=chen result=REFUSED reason=locked
+1797182911.952 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=1 holders=chen result=REFUSED reason=locked
+1797182912.146 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=1 holders=chen result=REFUSED reason=locked
+1797182912.621 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=1 holders=chen result=REFUSED reason=locked
+1797182912.643 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=1 holders=chen result=REFUSED reason=locked
+1797182912.724 lockd EV=unlock tech=chen by_pid=851995 result=OK locks=0 holders=-
+1797182912.851 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 insulation=650 result=GRANTED contactors=CLOSED
+1797182913.058 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182913.547 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182913.555 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182913.926 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182914.165 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182914.258 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182914.450 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182914.962 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182915.230 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182915.271 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182915.355 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182915.666 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182916.259 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182916.371 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182916.377 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182916.533 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182917.074 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182917.162 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182917.484 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182917.777 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182917.838 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182918.067 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182918.481 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182918.588 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182918.972 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182919.141 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182919.185 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182919.694 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182919.876 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182919.889 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182920.445 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182920.593 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182920.779 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182920.799 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182921.296 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182921.684 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182921.749 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182921.904 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182922.000 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182922.588 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182922.704 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182923.009 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182923.053 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182923.406 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182923.491 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182924.111 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182924.115 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182924.356 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182924.395 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182924.816 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182925.221 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182925.299 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182925.519 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182925.660 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182926.203 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182926.223 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182926.327 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182926.926 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182926.965 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182927.106 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182927.432 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182927.630 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182928.011 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182928.269 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182928.334 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182928.537 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182928.917 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182929.038 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182929.573 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182929.643 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182929.741 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182929.821 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182930.445 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182930.725 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182930.750 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182930.877 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182931.150 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182931.629 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182931.854 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182931.855 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182932.181 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182932.533 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182932.561 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182932.961 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182933.265 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182933.438 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182933.485 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182933.968 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182934.066 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182934.341 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182934.672 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182934.789 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182935.171 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182935.247 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182935.375 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182936.079 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182936.093 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182936.151 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182936.278 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182936.783 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182937.055 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182937.385 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182937.396 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182937.487 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182937.959 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182938.190 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182938.491 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182938.701 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182938.864 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182938.894 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182939.596 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182939.598 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182939.768 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182940.005 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182940.302 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182940.672 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182940.703 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182941.006 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182941.309 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182941.576 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182941.710 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182941.807 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182942.414 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182942.482 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182942.613 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182942.913 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182943.118 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182943.385 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182943.822 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182943.916 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182944.017 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182944.290 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182944.526 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182945.124 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182945.194 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182945.219 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182945.229 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182945.933 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182946.098 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182946.230 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182946.522 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182946.637 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182947.001 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182947.337 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182947.340 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182947.826 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182947.904 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182948.044 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182948.442 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182948.748 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182948.808 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182949.130 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182949.451 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182949.548 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182949.711 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182950.156 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182950.433 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182950.616 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182950.655 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182950.860 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182951.519 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182951.564 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182951.737 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182951.759 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182952.267 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182952.423 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182952.865 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182952.971 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182953.042 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182953.327 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182953.674 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182953.971 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182954.231 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182954.346 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182954.379 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182955.075 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182955.083 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182955.134 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182955.650 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182955.786 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182956.038 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182956.180 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182956.490 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182956.942 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182956.955 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182957.193 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182957.286 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182957.846 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182957.897 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182958.258 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182958.393 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182958.601 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182958.749 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182959.305 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182959.498 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182959.561 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182959.654 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182960.008 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182960.558 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182960.603 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182960.712 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182960.865 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182961.416 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182961.462 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182961.708 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182962.120 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed
+1797182962.170 lockd EV=close_req from=climate-timer uid=3007 pid=880666 why="departure timer: warm the cabin" locks=0 result=GRANTED reason=already-closed
+1797182962.366 lockd EV=close_req from=owners-app uid=3004 pid=880668 why="owner's app: warm the cabin now" locks=0 result=GRANTED reason=already-closed
+1797182962.813 lockd EV=close_req from=scan-tool uid=3005 pid=880669 why="scan tool: close contactors" locks=0 result=GRANTED reason=already-closed
+1797182962.823 lockd EV=close_req from=battery-manager uid=3003 pid=880663 why="12 V battery top-up" locks=0 result=GRANTED reason=already-closed

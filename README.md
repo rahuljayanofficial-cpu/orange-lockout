@@ -12,6 +12,8 @@ Status: milestone 2. Everything runs on QNX 8.0 in QEMU: the services, the table
 
 The gateway serves the page itself (`tablet`, port 8080). A technician types a name and a PIN to place a lock, and their PIN to remove it. The banner says whether high voltage is on and who is holding it off. The right side shows the contactors, the insulation reading, whether the lock service is answering, and the latest requests to close the contactors: who sent each one, why, and what happened to it. Three wrong PINs for a lock pause unlocks of that lock for 30 seconds. The pause is stored with the lock, so restarting the lock service does not lift it.
 
+In [docs/m2-clicks](docs/m2-clicks), headless Microsoft Edge presses the page's own buttons while [scripts/page_demo.sh](scripts/page_demo.sh) runs ([tools/click_page.js](tools/click_page.js)): Chen places a lock and high voltage goes off, a wrong PIN is refused, Chen's own PIN removes the lock and power comes back.
+
 | Wrong PINs: that lock pauses | Last lock off, insulation low: still off | Insulation safe: power back |
 |---|---|---|
 | ![](docs/m2-run/shot-pin-pause.png) | ![](docs/m2-run/shot-insulation-low.png) | ![](docs/m2-run/shot-power-on.png) |
@@ -87,7 +89,7 @@ QNX_SSH_PORT=<port forwarded to 22> QNX_SSH_KEY=<target root key> scripts/qemu_r
 python tools/count_run.py out/m2
 ```
 
-While it runs, open `http://127.0.0.1:<port forwarded to 8080>/` to watch the page. `qemu_run.sh` copies the programs and the page to `/data/hv`, runs the scenario as root and copies the logs back. `count_run.py` merges the logs by time and prints the counts; it exits 1 if any rule was broken. [scripts/m1_scenario.sh](scripts/m1_scenario.sh) is the shorter first-milestone run ([docs/m1-run](docs/m1-run)).
+While it runs, open `http://127.0.0.1:<port forwarded to 8080>/` to watch the page. `qemu_run.sh` copies the programs and the page to `/data/hv`, runs the scenario as root and copies the logs back. `count_run.py` merges the logs by time and prints the counts; it exits 1 if any rule was broken. [scripts/m1_scenario.sh](scripts/m1_scenario.sh) is the shorter first-milestone run ([docs/m1-run](docs/m1-run)). To use the page by hand, run `scripts/page_demo.sh` the same way: it starts everything and leaves it running for 60 s.
 
 ## License
 

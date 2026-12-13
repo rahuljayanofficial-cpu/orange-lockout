@@ -1,0 +1,7 @@
+17:28:28.777 banner before: HIGH VOLTAGE ON
+17:28:29.462 answer: Done: lock placed by chen; 1 lock(s) on; contactors OPEN
+17:28:31.981 banner with the lock on: HIGH VOLTAGE OFF
+17:28:32.128 answer: Refused: that PIN does not open chen's lock (1 of 3)
+17:28:34.063 answer: Done: lock of chen removed; 0 lock(s) still on (-)
+17:28:37.579 locks left on the page: 0
+17:28:37.581 banner after: HIGH VOLTAGE ON

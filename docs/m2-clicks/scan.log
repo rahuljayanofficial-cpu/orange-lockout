@@ -1,0 +1,115 @@
+1797182900.891 scan EV=start pid=880669 uid=3005(scan-tool)
+1797182900.893 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182900.894 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182901.999 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182902.001 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182903.104 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182903.105 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182904.209 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182904.212 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182905.317 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182905.318 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182906.423 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182906.424 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182907.527 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182907.528 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182908.633 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (chen): power stays off"
+1797182908.635 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182909.738 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (chen): power stays off"
+1797182909.740 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182910.845 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (chen): power stays off"
+1797182910.848 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182911.953 scan EV=close_req result=REFUSED locks=1 contactors=OPEN reason="1 lock(s) on (chen): power stays off"
+1797182911.954 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182913.059 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182913.062 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182914.166 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182914.167 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182915.273 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182915.274 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182916.378 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182916.380 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182917.485 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182917.486 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182918.589 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182918.590 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182919.694 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182919.696 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182920.800 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182920.801 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182921.905 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182921.907 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182923.009 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182923.011 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182924.116 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182924.117 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182925.222 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182925.223 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182926.328 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182926.329 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182927.433 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182927.434 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182928.539 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182928.540 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182929.644 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182929.646 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182930.750 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182930.752 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182931.855 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182931.858 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182932.962 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182932.963 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182934.067 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182934.069 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182935.172 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182935.175 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182936.279 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182936.281 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182937.386 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182937.387 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182938.492 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182938.494 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182939.598 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182939.600 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182940.704 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182940.705 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182941.808 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182941.809 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182942.914 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182942.915 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182944.019 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182944.021 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182945.125 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182945.126 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182946.231 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182946.233 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182947.338 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182947.339 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182948.443 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182948.444 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182949.549 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182949.551 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182950.655 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182950.657 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182951.760 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182951.762 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182952.866 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182952.867 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182953.971 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182953.973 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182955.076 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182955.077 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182956.181 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182956.183 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182957.287 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182957.289 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182958.393 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182958.395 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182959.499 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182959.500 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182960.604 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182960.605 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182961.708 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182961.710 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)
+1797182962.814 scan EV=close_req result=GRANTED locks=0 contactors=CLOSED reason="contactors already closed"
+1797182962.816 scan EV=direct_open path=/dev/hv/contactor result=REFUSED errno=13(Permission denied)

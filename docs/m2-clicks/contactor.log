@@ -1,0 +1,63 @@
+1797182899.701 contactor EV=start pid=839704 uid=3001 contactors=OPEN insulation=650
+1797182899.787 contactor EV=controller_connected pid=851993 uid=3002(lock-service) contactors=OPEN
+1797182900.764 contactor EV=insulation_reading from=650 to=650 (simulation)
+1797182900.881 contactor EV=state from=OPEN to=CLOSED by_pid=851993 precharge=done insulation=650
+1797182900.894 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182902.000 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182903.105 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182904.211 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182905.318 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182906.423 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182907.528 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182908.092 contactor EV=state from=CLOSED to=OPEN by_pid=851993
+1797182908.634 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182909.739 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182910.847 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182911.954 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182912.850 contactor EV=state from=OPEN to=CLOSED by_pid=851993 precharge=done insulation=650
+1797182913.061 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182914.167 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182915.273 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182916.379 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182917.485 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182918.590 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182919.695 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182920.800 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182921.906 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182923.010 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182924.117 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182925.223 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182926.328 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182927.434 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182928.539 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182929.645 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182930.751 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182931.857 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182932.962 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182934.068 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182935.174 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182936.280 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182937.387 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182938.493 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182939.599 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182940.704 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182941.809 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182942.915 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182944.020 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182945.125 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182946.232 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182947.338 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182948.444 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182949.550 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182950.656 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182951.761 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182952.867 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182953.972 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182955.077 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182956.182 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182957.288 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182958.394 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182959.499 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182960.604 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182961.709 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
+1797182962.815 contactor EV=open_refused path=/dev/hv/contactor pid=880669 uid=3005(scan-tool) reason=only-the-lock-service
