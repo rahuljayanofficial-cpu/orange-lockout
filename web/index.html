@@ -41,6 +41,7 @@ td.r{width:42%}
 .REFUSED{border:1px solid var(--amber);color:var(--amber)}
 .GRANTED{background:var(--orange);color:#1a0d02}
 .DONE{border:1px solid var(--muted);color:var(--muted)}
+.STARTED{border:1px solid var(--green);color:var(--green)}
 .counts{display:flex;gap:22px;margin-top:12px;color:var(--muted);font-size:13px}
 .counts b{color:var(--text);font-size:20px;display:block}
 .muted{color:var(--muted)}
@@ -66,19 +67,24 @@ td.r{width:42%}
 </section>
 </main>
 <script>
-const nice = {'battery-manager':'Battery manager','climate-timer':'Climate timer','owners-app':"Owner's app",'scan-tool':'Scan tool','tablet':'Tablet','unknown':'Unknown sender'};
+const nice = {'battery-manager':'Battery manager','climate-timer':'Climate timer','owners-app':"Owner's app",'scan-tool':'Scan tool','tablet':'Tablet','lock-service':'Lock service','unknown':'Unknown sender'};
 const $ = id => document.getElementById(id);
+const zoom = new URLSearchParams(location.search).get('zoom');   // larger text on big screens
+if (zoom) document.body.style.zoom = zoom;
 let lockKey = null;
 function el(tag, cls, text){ const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
 function clock(ms){ return new Date(ms).toLocaleTimeString([], {hour:'2-digit', minute:'2-digit', second:'2-digit', hourCycle:'h23'}); }
 async function act(path, name, pin){
+  let ok = false;
   try {
     const r = await fetch(path, {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams({name, pin})});
     const j = await r.json();
+    ok = !!j.ok;
     $('msg').textContent = (j.ok ? 'Done: ' : 'Refused: ') + j.reason;
     $('msg').style.color = j.ok ? 'var(--green)' : 'var(--amber)';
   } catch (e) { $('msg').textContent = 'No answer from the car.'; }
   refresh();
+  return ok;
 }
 function renderLocks(s){
   const key = s.locks.map(l => l.tech).join(',');
@@ -102,7 +108,12 @@ function renderLocks(s){
     sub.className = l.cooldown ? 'sub pause' : 'sub';
   }
 }
+let last = null;
 function render(s){
+  // While the lock service restarts it cannot be asked for its locks: they are
+  // safe in its storage, so keep showing the last known ones with today's car state.
+  if (s.lockService) last = s;
+  else if (last) s = Object.assign({}, last, {contactors: s.contactors, insulation: s.insulation, driver: s.driver, lockService: false});
   const on = s.contactors === 'CLOSED', n = s.locks.length;
   $('banner').className = on ? 'on' : (n ? '' : 'idle');
   $('bannerTitle').textContent = on ? 'HIGH VOLTAGE ON' : 'HIGH VOLTAGE OFF';
@@ -135,7 +146,7 @@ async function refresh(){
   try { const r = await fetch('/api/state', {cache:'no-store'}); render(await r.json()); }
   catch (e) { $('bannerTitle').textContent = 'No answer from the car'; }
 }
-$('placeForm').onsubmit = ev => { ev.preventDefault(); act('/api/lock', $('pname').value.trim().toLowerCase(), $('ppin').value); $('ppin').value = ''; };
+$('placeForm').onsubmit = ev => { ev.preventDefault(); act('/api/lock', $('pname').value.trim().toLowerCase(), $('ppin').value).then(ok => { if (ok) $('pname').value = ''; }); $('ppin').value = ''; };
 setInterval(refresh, 1000); refresh();
 </script>
 </body>

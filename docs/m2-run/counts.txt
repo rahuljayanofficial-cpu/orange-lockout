@@ -20,5 +20,5 @@ contactor-driver crash 1 (kill -9) with 2 lock(s) on: driver restarted with cont
 close requests refused after the last lock for a low insulation reading: 72
 close requests granted with no lock on: 68 (67 found them already closed)
 contactor closings: 1, with a lock on: 0
-first closing came after the last lock was removed, at insulation 650
+first closing after the last lock was removed: at insulation 650
 rules broken: 0

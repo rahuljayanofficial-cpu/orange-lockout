@@ -206,6 +206,7 @@ static void handle(int c)
     }
     char method[8] = "", path[64] = "";
     sscanf(req, "%7s %63s", method, path);
+    path[strcspn(path, "?")] = '\0';   /* the page may carry options, e.g. ?zoom=1.45 */
 
     if (strcmp(method, "GET") == 0 && (strcmp(path, "/") == 0 || strcmp(path, "/index.html") == 0)) {
         int fd = open(WEB_PAGE, O_RDONLY);

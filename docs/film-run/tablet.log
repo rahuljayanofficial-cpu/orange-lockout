@@ -1,0 +1,4 @@
+1797185642.348 tablet EV=start pid=851995 uid=3006(tablet) port=8080
+1797185679.854 tablet EV=http_lock tech=asha result=DONE reason="lock placed by asha; 1 lock(s) on; contactors OPEN"
+1797185701.116 tablet EV=http_unlock tech=asha result=REFUSED reason="that PIN does not open asha's lock (1 of 3)"
+1797185718.396 tablet EV=http_unlock tech=asha result=DONE reason="lock of asha removed; no locks left"

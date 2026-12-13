@@ -4,7 +4,7 @@ An electric car stays powered down while any technician still holds a lock, even
 
 Electric cars switch their high voltage on by themselves: to top up the 12 V battery, to warm the cabin on a departure timer or when the owner's app asks, or when a scan tool runs a routine. In a workshop that can happen while someone is working near the orange high-voltage cables. Orange Lockout runs on the car's QNX 8.0 gateway. Each technician places their own lock from a tablet page, and only their PIN removes it. While any lock is on, every request to close the high-voltage contactors is refused, whoever sends it. When the last lock comes off, the contactors close only if the insulation reading is safe. If the lock service or the contactor driver crashes, the contactors stay open and the locks come back.
 
-Status: milestone 2. Everything runs on QNX 8.0 in QEMU: the services, the tablet page and one counted fault run ([docs/m2-run](docs/m2-run)).
+Everything here runs on QNX 8.0 (x86_64, in QEMU), built with qcc (GCC 12.2.0) from QNX SDP 8.0: the services, the tablet page, one counted fault run ([docs/m2-run](docs/m2-run)) and the run behind the demo video ([docs/film-run](docs/film-run)).
 
 ## The tablet page
 
@@ -41,6 +41,10 @@ Six programs, each its own QNX process under its own user id:
 - **Locks survive restarts.** `save_locks()` writes the table to a temporary file, calls `fsync()`, then renames it over the database, before a lock or an unlock is confirmed. The PIN itself is never stored, only a salted hash, and no log line contains a PIN.
 - **A limit on wrong PINs.** `do_unlock()` counts wrong PINs per lock; the third starts a 30-second pause in which even the right PIN is refused. The count and the end of the pause are saved with the lock.
 - **Two independent interlocks.** `lockd` refuses a close when the insulation reading is below 500 ohm/V, and the driver refuses it again on its own.
+
+## In the demo video
+
+The video (1:51) is one real run of [scripts/film_scenario.sh](scripts/film_scenario.sh) on QNX 8.0 in QEMU, its logs in [docs/film-run](docs/film-run). 0:00 the car is awake with high voltage on; 0:24 Asha places her lock on the page served from QNX and the contactors open; 0:32 the battery manager, climate timer, owner's app and scan tool are refused; 0:44 a wrong PIN is refused; 0:50 the lock service is killed: the page shows it started again with Asha's lock restored and the contactors open; 0:58 the last lock comes off but the insulation reading is low, so power stays off; 1:06 the reading is safe and power returns; 1:22 the counts from the run's logs; 1:27 the processes and users on the QNX target, with their log lines.
 
 ## The counted fault run
 
@@ -89,7 +93,7 @@ QNX_SSH_PORT=<port forwarded to 22> QNX_SSH_KEY=<target root key> scripts/qemu_r
 python tools/count_run.py out/m2
 ```
 
-While it runs, open `http://127.0.0.1:<port forwarded to 8080>/` to watch the page. `qemu_run.sh` copies the programs and the page to `/data/hv`, runs the scenario as root and copies the logs back. `count_run.py` merges the logs by time and prints the counts; it exits 1 if any rule was broken. [scripts/m1_scenario.sh](scripts/m1_scenario.sh) is the shorter first-milestone run ([docs/m1-run](docs/m1-run)). To use the page by hand, run `scripts/page_demo.sh` the same way: it starts everything and leaves it running for 60 s.
+While it runs, open `http://127.0.0.1:<port forwarded to 8080>/` to watch the page. `qemu_run.sh` copies the programs and the page to `/data/hv`, runs the scenario as root and copies the logs back. `count_run.py` merges the logs by time and prints the counts; it exits 1 if any rule was broken. [scripts/m1_scenario.sh](scripts/m1_scenario.sh) is the shorter first-milestone run ([docs/m1-run](docs/m1-run)). To use the page by hand, run `scripts/page_demo.sh` the same way: it starts everything and leaves it running for 60 s. [scripts/film_scenario.sh](scripts/film_scenario.sh) is the run behind the video: a browser places and removes the lock on the page, and the script kills the lock service and moves the insulation reading.
 
 ## License
 

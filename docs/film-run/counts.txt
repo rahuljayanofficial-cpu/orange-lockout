@@ -1,0 +1,20 @@
+Orange Lockout run: docs/film-run
+close requests while a lock was on: 47, refused: 47
+    from battery-manager  16 asked, 16 refused
+    from climate-timer    10 asked, 10 refused
+    from owners-app       12 asked, 12 refused
+    from scan-tool        9 asked, 9 refused
+close requests with no lock service to answer (during restarts): 4, none granted
+unlocks refused with a wrong PIN: 1
+unlocks done with the lock's own PIN: 1
+tablet page service: lock DONE 1
+tablet page service: unlock DONE 1
+tablet page service: unlock REFUSED 1
+direct opens of the contactor driver by the scan tool: 28, refused: 28
+commands the contactor driver refused (not the controller): 0
+lock-service crash 1 (kill -9) with 1 lock(s) on: contactors held OPEN; restarted with 1 lock(s) (asha)
+close requests refused after the last lock for a low insulation reading: 10
+close requests granted with no lock on: 87 (85 found them already closed)
+contactor closings: 2, with a lock on: 0
+first closing after the last lock was removed: at insulation 650
+rules broken: 0

@@ -1,0 +1,9 @@
+1797185643.399 scenario film: the car's four requesters ask for power at a calm pace 
+1797185680.446 scenario asha's lock is on 
+1797185701.596 scenario a wrong PIN was refused on asha's lock 
+1797185705.667 scenario fault: kill -9 the lock service (pid 851993) with asha's lock on 
+1797185711.759 scenario insulation reading falls to 300 
+1797185719.327 scenario the last lock is off 
+1797185726.377 scenario insulation reading back to 650 
+1797185756.445 scenario end: stopping requesters and services 
+1797185758.524 scenario done 

@@ -182,9 +182,9 @@ def main():
     print("close requests refused after the last lock for a low insulation reading: %d" % insulation_refused)
     print("close requests granted with no lock on: %d (%d found them already closed)" % (granted_after, already))
     print("contactor closings: %d, with a lock on: %d" % (len(closes), closed_while_locked))
-    if closes and last_unlock_t is not None:
-        print("first closing came %s the last lock was removed, at insulation %d"
-              % ("after" if closes[0][0] > last_unlock_t else "BEFORE", closes[0][2]))
+    after = [c for c in closes if last_unlock_t is not None and c[0] > last_unlock_t]
+    if after:
+        print("first closing after the last lock was removed: at insulation %d" % after[0][2])
     if broken:
         print("RULES BROKEN:")
         for b in broken:

@@ -339,7 +339,10 @@ static void do_unlock(const hvl_req_t *q, pid_t pid, uid_t euid, hvl_reply_t *re
     }
     char names[MAX_LOCKS * 16 + 8];
     lock_names(names, sizeof(names));
-    REPLY(1, "lock of %s removed; %d lock(s) still on (%s)", q->tech, nlocks, names);
+    if (nlocks == 0)
+        REPLY(1, "lock of %s removed; no locks left", q->tech);
+    else
+        REPLY(1, "lock of %s removed; still locked by %s", q->tech, names);
     LOG(WHO, "EV=unlock tech=%s by_pid=%d result=OK locks=%d holders=%s", q->tech, pid, nlocks,
         names);
 }
@@ -544,6 +547,15 @@ int main(void)
     lock_names(names, sizeof(names));
     LOG(WHO, "EV=start pid=%d uid=%d restored_locks=%d holders=%s contactors=%s", getpid(),
         (int)getuid(), nlocks, names, state_name(s.state));
+    /* The page shows a restart as an event of its own: after a crash, the
+     * locks it found again and the state it left the contactors in. */
+    char why[56];
+    if (nlocks > 0)
+        snprintf(why, sizeof(why), "%d lock(s) restored (%s); contactors %s", nlocks, names,
+                 state_name(s.state));
+    else
+        snprintf(why, sizeof(why), "no locks; contactors %s", state_name(s.state));
+    add_event(getuid(), "lock service started", "STARTED", why);
 
     dispatch_context_t *ctp = dispatch_context_alloc(dpp);
     for (;;) {
